@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- To add a top banner: upload banner.png to this repo and uncomment the line below -->
- <img src="./58cff73b951850f6fbce7d6ec7718adf.jpg" width="100%" alt="Banner" /> 
+ <img src="./154fd75e755de9ae9104b5387fe3d6d5.jpg" width="100%" alt="Banner" /> 
 
 <h2>Ali Nour</h2>
 
