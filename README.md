@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- To add a top banner like 3361559784/sumimakito: upload banner.png to this repo and uncomment the line below -->
+<!-- To add a top banner: upload banner.png to this repo and uncomment the line below -->
 <!-- <img src="./banner.png" width="100%" alt="Banner" /> -->
 
 <h2>Ali Nour</h2>
@@ -19,9 +19,12 @@
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/BASH-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
+  <img src="https://img.shields.io/badge/DART-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
   <br>
   <img src="https://img.shields.io/badge/ARCH_LINUX-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
   <img src="https://img.shields.io/badge/HYPRLAND-58E1FF?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
@@ -38,4 +41,4 @@ CS student at 1337 Coding School (42 Network) coding in C and Python. Focused on
 
 - **Environment:** Arch Linux + Hyprland, Neovim (LazyVim), Zsh
 - **Learning:** Low-level C systems, data structures, Python & AI workflows
-- **Games I play:** Valorant, The Finals, Undertale, Portal
+- **Games I play:** Hollow Knight, The Finals
