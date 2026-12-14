@@ -1,20 +1,19 @@
 <div align="center">
 
-<!-- Upload a banner.png or banner.gif to your Ali0-nour repo, then remove the comment tags below -->
-<!-- <img src="./banner.gif" width="750" alt="Banner" /> -->
+<!-- To add a top banner like 3361559784/sumimakito: upload banner.png to this repo and uncomment the line below -->
+<!-- <img src="./banner.png" width="100%" alt="Banner" /> -->
 
 <h2>Ali Nour</h2>
 
 <p>
-  <code>HI</code><br>
+  <code>hi / Ali0-nour</code><br>
   CS student at <b>1337 (42 Network)</b> · Systems programming in <b>C</b> · Exploring <b>Python & AI</b>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/1337_RABAT-42_NETWORK-18181B?style=flat-square&logo=42&logoColor=00BABC" alt="1337" />
-  <img src="https://img.shields.io/badge/DISTRO-ARCH_LINUX-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/WM-HYPRLAND-58E1FF?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/EDITOR-NEOVIM-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
+  <img src="https://img.shields.io/badge/CAMPUS-1337_RABAT_(42)-00BABC?style=flat-square&logo=42&logoColor=white" alt="Campus" />
+  <img src="https://img.shields.io/badge/FOCUS-SYSTEMS_%26_AI-7AA2F7?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING_IN_C-2EA043?style=flat-square" alt="Status" />
 </p>
 
 <p>
@@ -23,7 +22,20 @@
   <img src="https://img.shields.io/badge/BASH-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <br>
+  <img src="https://img.shields.io/badge/ARCH_LINUX-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/HYPRLAND-58E1FF?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
+  <img src="https://img.shields.io/badge/NEOVIM-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
   <img src="https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/MAKE-427819?style=flat-square&logo=cmake&logoColor=white" alt="Make" />
 </p>
 
 </div>
+
+---
+
+CS student at 1337 Coding School (42 Network) coding in C and Python. Focused on Unix internals, memory management, algorithms, and AI.
+
+- **Environment:** Arch Linux + Hyprland, Neovim (LazyVim), Zsh
+- **Learning:** Low-level C systems, data structures, Python & AI workflows
+- **Games I play:** Valorant, The Finals, Undertale, Portal
