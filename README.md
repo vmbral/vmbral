@@ -6,7 +6,7 @@
 <h2>Ali Nour</h2>
 
 <p>
-  <code>hi / Ali0-nour</code><br>
+  <code>HI</code><br>
   CS student at <b>1337 (42 Network)</b> · Systems programming in <b>C</b> · Exploring <b>Python & AI</b>
 </p>
 
