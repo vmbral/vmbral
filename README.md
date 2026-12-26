@@ -33,6 +33,10 @@
   <img src="https://img.shields.io/badge/MAKE-427819?style=flat-square&logo=cmake&logoColor=white" alt="Make" />
 </p>
 
+<p>
+  <img src="https://flexinette.com/b/sapXtLTSQbYhno" alt="42 badge of alnour" />
+</p>
+
 </div>
 
 ---
