@@ -56,10 +56,13 @@
 - Going deeper into **C systems programming** at 1337: memory, file descriptors, and algorithms.
 - Exploring **Python & AI workflows** on Linux.
 
-## GitHub
+## GitHub & 42
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vmbral&amp;theme=tokyonight" width="700" alt="vmbral's GitHub profile summary" />
+  <a href="https://profile.intra.42.fr/users/alnour">
+    <img src="https://flexinette.com/b/sapXtLTSQbYhno" height="150" alt="42 badge of alnour" />
+  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vmbral&amp;theme=tokyonight" width="500" alt="vmbral's GitHub profile summary" />
 </p>
 
 ## Off the clock
