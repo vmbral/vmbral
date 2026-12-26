@@ -2,9 +2,10 @@
   <img src="assets/banner.png" width="100%" alt="Ali Nour (@vmbral) — C · Linux · systems tooling" />
 </div>
 
-**CS student at 1337 Rabat (42 Network)** — writing C, learning how the machine works, and building small tools for Linux.
-
-[GitHub](https://github.com/vmbral) · [42 Intra](https://profile.intra.42.fr/users/alnour) · [Email](mailto:alinor.zero@gmail.com)
+<p align="center">
+  <b>CS student at 1337 Rabat (42 Network)</b> — writing C, learning how the machine works, and building small tools for Linux.<br/>
+  <a href="https://github.com/vmbral">GitHub</a> · <a href="https://profile.intra.42.fr/users/alnour">42 Intra</a> · <a href="mailto:alinor.zero@gmail.com">Email</a>
+</p>
 
 <div align="center">
   <img src="assets/stack.png" width="620" alt="C, Python, Bash, JavaScript, Arch Linux, Hyprland, Neovim, Git, Make, Linux" />
