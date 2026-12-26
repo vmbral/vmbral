@@ -21,6 +21,15 @@
 </p>
 
 <p>
+  <img src="https://flexinette.com/b/sapXtLTSQbYhno" height="185" alt="42 badge of alnour" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vmbral&theme=tokyonight" height="185" alt="GitHub Stats" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=vmbral&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p>
   <b>Languages</b><br>
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -35,11 +44,6 @@
   <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Make-427819?style=flat-square&logo=cmake&logoColor=white" alt="Make" />
-</p>
-
-<p>
-  <img src="https://flexinette.com/b/sapXtLTSQbYhno" height="180" alt="42 badge of alnour" />
-  <img src="https://github-readme-stats.vercel.app/api?username=vmbral&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
 </p>
 
 </div>
