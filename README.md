@@ -60,9 +60,11 @@
 
 <p align="center">
   <a href="https://profile.intra.42.fr/users/alnour">
-    <img src="https://flexinette.com/b/sapXtLTSQbYhno" height="150" alt="42 badge of alnour" />
+    <img src="https://flexinette.com/b/sapXtLTSQbYhno" width="420" alt="42 badge of alnour" />
   </a>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vmbral&amp;theme=tokyonight" width="500" alt="vmbral's GitHub profile summary" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vmbral&amp;theme=tokyonight" width="700" alt="vmbral's GitHub profile summary" />
 </p>
 
 ## Off the clock
