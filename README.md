@@ -6,14 +6,9 @@
 
 [GitHub](https://github.com/vmbral) · [42 Intra](https://profile.intra.42.fr/users/alnour) · [Email](mailto:alinor.zero@gmail.com)
 
-## Projects
-
-- **[gpush](https://github.com/vmbral/gpush)** — one-command Git add, commit, and push for multi-remote repos · `Bash`
-- **[nvim-config](https://github.com/vmbral/nvim-config)** — LazyVim setup for 42 C development · `Lua`
-- **[myPool](https://github.com/vmbral/myPool)** — 1337 Rabat Piscine archive: Shell00 and C00–C03, C05–C06 · `C` · `Shell`
-- **[toDoApp](https://github.com/vmbral/toDoApp)** — early Flutter/Dart todo app · `Dart`
-
-**Toolbox:** C · Python · Bash · JavaScript — Arch Linux · Hyprland · Neovim · Git · Make
+<div align="center">
+  <img src="assets/stack.png" width="620" alt="C, Python, Bash, JavaScript, Arch Linux, Hyprland, Neovim, Git, Make, Linux" />
+</div>
 
 <div align="center">
   <a href="https://profile.intra.42.fr/users/alnour">
@@ -21,4 +16,8 @@
   </a>
 </div>
 
-<p align="center"><sub>Off the clock: <code>Hollow Knight</code> · <code>The Finals</code></sub></p>
+---
+
+<div align="center">
+  <sub>Built with C, curiosity, and too many terminal tabs.</sub>
+</div>
