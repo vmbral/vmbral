@@ -1,55 +1,73 @@
 <div align="center">
+  <img src="assets/banner.png" width="100%" alt="Ali Nour (@vmbral) — C · Linux · systems tooling" />
+</div>
 
-<img src="./154fd75e755de9ae9104b5387fe3d6d5.jpg" width="100%" alt="Banner" />
-
-<h2>Ali Nour</h2>
-
-<p>
-  CS student at <b>1337 Rabat (42 Network)</b> · Systems programming in <b>C</b> · Exploring <b>Python &amp; AI</b>
+<p align="center">
+  <b>CS student at 1337 Rabat (42 Network)</b> — writing C, learning how the machine works, and building small tools for Linux.<br/>
+  Currently building <a href="https://github.com/vmbral/gpush"><b>gpush</b></a> and going deeper into systems programming.
 </p>
 
-<p>
-  <a href="mailto:alinor.zero@gmail.com">
-    <img src="https://img.shields.io/badge/Email-alinor.zero%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+<p align="center">
+  <a href="https://github.com/vmbral/gpush">
+    <img src="https://img.shields.io/badge/gpush-v1.6.1-0891b2?style=for-the-badge&amp;logo=git&amp;logoColor=white&amp;labelColor=0b1226" alt="gpush v1.6.1" />
   </a>
-  <a href="https://github.com/vmbral">
-    <img src="https://img.shields.io/badge/GitHub-vmbral-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/vmbral/nvim-config">
+    <img src="https://img.shields.io/badge/nvim--config-LazyVim-7c3aed?style=for-the-badge&amp;logo=neovim&amp;logoColor=white&amp;labelColor=0b1226" alt="nvim-config" />
+  </a>
+  <a href="mailto:alinor.zero@gmail.com">
+    <img src="https://img.shields.io/badge/email-alinor.zero%40gmail.com-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=0b1226" alt="Email" />
   </a>
   <a href="https://profile.intra.42.fr/users/alnour">
-    <img src="https://img.shields.io/badge/42_Intra-alnour-00BABC?style=flat-square&logo=42&logoColor=white" alt="42 Intra" />
+    <img src="https://img.shields.io/badge/42%20Intra-alnour-0f766e?style=for-the-badge&amp;logo=42&amp;logoColor=white&amp;labelColor=0b1226" alt="42 Intra" />
   </a>
 </p>
-
-<p>
-  <img src="https://flexinette.com/b/sapXtLTSQbYhno" height="185" alt="42 badge of alnour" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vmbral&theme=tokyonight" height="185" alt="GitHub Stats" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=vmbral&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-</p>
-
-<p>
-  <b>Languages</b><br>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-<p>
-  <b>Environment &amp; Tools</b><br>
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" alt="Hyprland" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Make-427819?style=flat-square&logo=cmake&logoColor=white" alt="Make" />
-</p>
-
-</div>
 
 ---
 
-- **Focus:** Unix internals, memory management, algorithms, and AI workflows
-- **Environment:** Arch Linux · Hyprland · Neovim (LazyVim) · Zsh
-- **Games:** Hollow Knight · The Finals
+## Featured work
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[gpush](https://github.com/vmbral/gpush)** | One-command Git automation: add, commit, and push every tracked repo. Syncs multiple remotes, handles rejected pushes safely, and can notify you on Telegram or push on logout. Currently **v1.6.1**. | `Bash` `Git` `CLI` |
+| **[nvim-config](https://github.com/vmbral/nvim-config)** | My LazyVim setup for 42 C development — 42 headers, Norminette diagnostics, `c_formatter_42`, clangd, Valgrind, and C/Makefile snippets. | `Lua` `Neovim` `42` |
+| **[myPool](https://github.com/vmbral/myPool)** | 1337 Rabat Piscine archive: Shell00 and C00–C03, C05–C06 exercises, kept as written during the pool. | `C` `Shell` |
+
+<sub>More on GitHub: <a href="https://github.com/vmbral/toDoApp">toDoApp</a> — an early Flutter/Dart todo app.</sub>
+
+## Toolbox
+
+**Languages**<br>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&amp;logo=c&amp;logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Bash-121011?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+
+**Environment & tools**<br>
+<img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&amp;logo=archlinux&amp;logoColor=white" alt="Arch Linux" />
+<img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&amp;logo=hyprland&amp;logoColor=black" alt="Hyprland" />
+<img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&amp;logo=neovim&amp;logoColor=white" alt="Neovim" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Make-427819?style=flat-square&amp;logo=gnumake&amp;logoColor=white" alt="Make" />
+
+## Currently
+
+- Building **gpush** — making multi-remote Git workflows boringly reliable.
+- Going deeper into **C systems programming** at 1337: memory, file descriptors, and algorithms.
+- Exploring **Python & AI workflows** on Linux.
+
+## GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vmbral&amp;theme=tokyonight" width="700" alt="vmbral's GitHub profile summary" />
+</p>
+
+## Off the clock
+
+`Hollow Knight` · `The Finals`
+
+---
+
+<div align="center">
+  <sub>Built with C, curiosity, and too many terminal tabs.</sub>
+</div>
